@@ -1,0 +1,8 @@
+/target
+/dist
+*_unlocked.pdf
+*_protected.pdf
+# sample_pdf/: keep only the two sample files, not outputs from trying the README examples
+/sample_pdf/*.pdf
+!/sample_pdf/sample_protected.pdf
+!/sample_pdf/sample_unprotected.pdf
